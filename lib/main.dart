@@ -1,5 +1,5 @@
-import 'package:app_controle_caixa/caixa_home_page.dart';
 import 'package:app_controle_caixa/movimentacao.dart';
+import 'package:app_controle_caixa/tela_inicial_page.dart';
 import 'package:flutter/material.dart';
 import 'package:hive/hive.dart';
 import 'package:hive_flutter/hive_flutter.dart';
@@ -21,7 +21,7 @@ class CaixaApp extends StatelessWidget {
       debugShowCheckedModeBanner: false,
       title: 'Controle de Caixa',
       theme: ThemeData(primarySwatch: Colors.blue),
-      home: const CaixaHomePage(),
+      home: const TelaInicial(),
     );
   }
 }
