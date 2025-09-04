@@ -1,8 +1,19 @@
-class Movimentacao {
-  final String descricao;
-  final double valor;
-  final bool entrada;
-  final DateTime data;
+import 'package:hive/hive.dart';
+part 'movimentacao.g.dart';
+
+@HiveType(typeId: 0)
+class Movimentacao extends HiveObject {
+  @HiveField(0)
+  String descricao;
+
+  @HiveField(1)
+  double valor;
+
+  @HiveField(2)
+  bool entrada;
+
+  @HiveField(3)
+  DateTime data;
 
   Movimentacao({
     required this.descricao,
