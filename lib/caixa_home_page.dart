@@ -30,7 +30,7 @@ class _CaixaHomePageState extends State<CaixaHomePage> {
         return StatefulBuilder(
           builder: (context, setStateDialog) {
             return AlertDialog(
-              title: const Text("Nova Movimentação"),
+              title: const Text("Nova Movimentação "),
               content: Column(
                 mainAxisSize: MainAxisSize.min,
                 children: [
